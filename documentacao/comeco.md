@@ -32,4 +32,4 @@ e após o usuáio informá-los, deve realizar as verificações necessárias par
     O valor total da compra.
 Deve mostrar também, dois botões que contenham os títulos "Aceitar" e "Recusar" para dar inicio ao pedido do cliente.
 
-006 -
+006 - 
